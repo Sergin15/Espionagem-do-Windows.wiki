@@ -24,12 +24,44 @@ Fizemos o Download do Windows 11 no [Site Oficial da Micorsoft](https://www.micr
 
 > [Como instalar o Windows 11 no Virtualbox](https://simplificandoredes.com/instalar-o-windows-11-em-virtualbox/)
 
-Foi realizada a captura de pacotes durante de cerca de 60 minutos (durante e depois da instalação), para isso utilizamos a ferramenta Wireshark.
+***
+
+### Análise
+Foi realizada a captura de pacotes durante de cerca de 60 minutos (durante e depois da instalação), para isso utilizamos a ferramenta Wireshark. Caso você queira analisar o arquivo completo, pode baixá-lo através do link: [Clique aqui para fazer o Download](https://drive.google.com/file/d/17W2MWozlKlZV8-GY02lWO5p4AZnhpy8m/view?usp=sharing)
+
 No arquivo gerado pôde-se observar alguns pontos importantes, como:
 * **A quantidade de tráfego gerado:**
+
+![tamanho do arquivo](https://github.com/Sergin15/Espionagem-do-Windows/assets/124715236/e2a04860-bf36-4f2b-a4f0-96d7d6c88a67)
+
+Acima temos o tamanho do arquivo gerado.
+
+***
+
+![time](https://github.com/Sergin15/Espionagem-do-Windows/assets/124715236/df0aec0e-2aaf-45dc-bc46-72c014d953f5)
+
+![estatisticas](https://github.com/Sergin15/Espionagem-do-Windows/assets/124715236/4add7a32-458c-4605-b06b-24c758a7272d)
+
+Aqui temos o tempo e as estatísticas gerais geradas pelo Wireshark, respectivamente.
+
 * **A quantidade de Hosts de destino:**
+
+![ips visitadas](https://github.com/Sergin15/Espionagem-do-Windows/assets/124715236/5c74879e-4131-4909-9497-701f2687a94c)
+
 * **Host e/ou IP mais usado como destino:**
+
+![ip mais visitados](https://github.com/Sergin15/Espionagem-do-Windows/assets/124715236/2b7c6f09-dbe7-4c87-b831-42840d53b661)
+
 * **Serviços de destino Host:**
+
+Na imagem anterior podemos observar que os 2 IPs mais visitados são reservados para redes privadas (como LANs privadas, redes internas, etc.). Portanto, 192.168.2.101 e 192.168.2.107 não possuem localização física atribuída.
+
+Já o terceiro IP refere-se à imagem abaixo.
+
+![terceiro mais visitado](https://github.com/Sergin15/Espionagem-do-Windows/assets/124715236/47902d90-1740-4b43-81f7-9e6d16276d94)
+
 
 ***
 ## Conclusão
+
+A análise do arquivo de captura contendo mais de meio milhão de pacotes no Wireshark demonstra a complexidade e a riqueza de informações que podem ser obtidas ao monitorar o tráfego de rede. Esses dados capturados são valiosos para diagnosticar problemas de rede, melhorar a segurança cibernética e compreender o funcionamento de dispositivos e aplicativos em uma rede. A capacidade do Wireshark de registrar tantos pacotes e oferecer recursos de filtragem e análise torna-o uma ferramenta poderosa para profissionais de rede e segurança, permitindo que eles extraiam insights significativos a partir de enormes volumes de informações
