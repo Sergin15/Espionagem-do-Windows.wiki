@@ -14,7 +14,11 @@ Olá, este trabalho foi realizado como parte da disciplina de Segurança e Audit
 
 ***
 ## Sobre o Windows 11
-O Windows 11 é a atual e principal versão da família de sistemas operacionais Windows NT, anunciada em 24 de junho de 2021, e desenvolvida pela Microsoft. Com o lançamento em 5 de outubro de 2021, é o sucessor do Windows 10, lançado seis anos antes. O Windows 11 está disponível como uma atualização gratuita do Windows 10, Windows 8.1 e Windows 7 por meio do Windows Update para dispositivos compatíveis
+O Windows 11 é a atual e principal versão da família de sistemas operacionais Windows NT, anunciada em 24 de junho de 2021, e desenvolvida pela Microsoft. Com o lançamento em 5 de outubro de 2021, é o sucessor do Windows 10, lançado seis anos antes. O Windows 11 está disponível como uma atualização gratuita do Windows 10, Windows 8.1 e Windows 7 por meio do Windows Update para dispositivos compatíveis. 
+Abaixo se tem a versão do Windows que utilizamos.
+
+![WhatsApp Image 2023-10-16 at 20 12 31](https://github.com/Sergin15/Espionagem-do-Windows/assets/124715236/f215f973-b623-4a5a-a51e-73bf71400d64)
+
 
 ## Metodologia
 Para realização do trabalho utilizamos o software de virtualização [Virtualbox](https://www.virtualbox.org/wiki/VirtualBox) em uma máquina Windows.
